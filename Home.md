@@ -2,5 +2,5 @@ Welcome to the Genius-Android wiki!
 
 == Quick Links ==
 
-* http://genius.qiujuer.net/[Sites]
-* http://www.qiujuer.net/[Qiujuer]
+* [Sites](http://genius.qiujuer.net/)
+* [Qiujuer](http://www.qiujuer.net/)
