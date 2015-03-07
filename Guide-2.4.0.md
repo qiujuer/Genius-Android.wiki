@@ -1,6 +1,6 @@
 ## Version 2.4.0 Guide
 
-[`中文`](Guide-2.4.0-ZH.md) [`English`](Guide-2.4.0.md) [`Guides`](GuideCatalog.md) [`Sample`](https://raw.githubusercontent.com/qiujuer/Genius-Android/resource/simples/genius_2.4.0.apk)
+[`中文`](Guide-2.4.0-ZH) [`English`](Guide-2.4.0) [`Guides`](GuideCatalog.md) [`Sample`](https://raw.githubusercontent.com/qiujuer/Genius-Android/resource/simples/genius_2.4.0.apk)
 
 
 ##What is Genius-Android?
