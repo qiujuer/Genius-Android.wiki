@@ -5,6 +5,9 @@ Welcome to the Genius-Android wiki!
 * [Sites](http://genius.qiujuer.net/)
 * [Qiujuer](http://www.qiujuer.net/)
 
+
+== Wiki Links ==
+
 * [Guides](GuideCatalog)
 * [ImportEclipse](EclipseImport)
 
