@@ -119,7 +119,7 @@
 
 ## Resource
 
-[`Files`](Release)
+[`Release Files`](Release)
 
 
 ## Picture
