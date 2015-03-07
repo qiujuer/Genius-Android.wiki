@@ -16,10 +16,10 @@
 ![MaterialButton](https://raw.githubusercontent.com/qiujuer/Genius-Android/resource/images/first/6A589E80.gif)
 
 ##### Themes
-![Themes](https://raw.githubusercontent.com/qiujuer/Genius-Android/resource/images/first/82891FA0.gif)
+![Themes](https://raw.githubusercontent.com/qiujuer/Genius-Android/resource/images/first/82891FA0.png)
 
 ##### BlurKit
-![BlurKit](https://raw.githubusercontent.com/qiujuer/Genius-Android/resource/images/first/EA925260.gif)
+![BlurKit](https://raw.githubusercontent.com/qiujuer/Genius-Android/resource/images/first/EA925260.png)
 
 
 ## Function modules
