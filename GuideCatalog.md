@@ -1,4 +1,4 @@
-# Guides
+## Menu
 
 * `Version 2.4.0`
   > *  [`English`](Guide_2.4.0)
