@@ -4,3 +4,13 @@ Welcome to the Genius-Android wiki!
 
 * [Sites](http://genius.qiujuer.net/)
 * [Qiujuer](http://www.qiujuer.net/)
+
+* [Guides](GuideCatalog)
+* [ImportEclipse](EclipseImport)
+
+
+== Notes Links ==
+
+* [V-III](NotesThird)
+* [V-II](NotesSecond)
+* [V-I](NotesFirst)
