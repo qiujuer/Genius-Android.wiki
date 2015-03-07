@@ -14,6 +14,6 @@ Welcome to the Genius-Android wiki!
 
 == Notes Links ==
 
-* [V-III](NotesThird)
-* [V-II](NotesSecond)
-* [V-I](NotesFirst)
+* [V-III...Start](NotesThird)
+* [V-II....Running](NotesSecond)
+* [V-I.....End](NotesFirst)
