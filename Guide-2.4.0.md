@@ -1,6 +1,6 @@
 ## Version 2.4.0 Guide
 
-[`中文`](Guide-2.4.0-ZH) [`English`](Guide-2.4.0) [`Guides`](GuideCatalog.md) [`Sample`](https://raw.githubusercontent.com/qiujuer/Genius-Android/resource/simples/genius_2.4.0.apk)
+[`中文`](Guide-2.4.0-ZH) [`English`](Guide-2.4.0) [`Guides`](GuideCatalog) [`Sample`](https://raw.githubusercontent.com/qiujuer/Genius-Android/resource/simples/genius_2.4.0.apk)
 
 
 ##What is Genius-Android?
@@ -98,7 +98,7 @@ dependencies {
 
 * Version: `2.4.0`
 * Date: `2015-03-02`
-* Log: [`Notes`](NotesSecond.md)
+* Log: [`Notes`](NotesSecond)
 
 
 ## Method of application
@@ -496,7 +496,7 @@ Download the project, the project can be imported into `Android Studio`, Android
 
 Project which contains a library and a test project, the library can be imported into your own project use.
 
-[`Eclipse`](EclipseImport.md) Cannot import directly in the program, please create a project in accordance with the corresponding category replacement to their projects.
+[`Eclipse`](EclipseImport) Cannot import directly in the program, please create a project in accordance with the corresponding category replacement to their projects.
 
 
 ## Feedback
