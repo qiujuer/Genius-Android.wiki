@@ -1,6 +1,6 @@
 ## Version 2.4.0 Guide
 
-[`中文`](Guide-2.4.0-ZH) [`English`](Guide-2.4.0) [`Guides`](GuideCatalog) [`Sample`](https://raw.githubusercontent.com/qiujuer/Genius-Android/resource/simples/genius_2.4.0.apk)
+[`中文`](Guide_2.4.0_ZH) [`English`](Guide_2.4.0) [`Guides`](GuideCatalog) [`Sample`](https://raw.githubusercontent.com/qiujuer/Genius-Android/resource/simples/genius_2.4.0.apk)
 
 
 ##What is Genius-Android?
@@ -40,7 +40,7 @@
 ![ThemeColors](https://raw.githubusercontent.com/qiujuer/Genius-Android/resource/images/second/AA31BFB4.png)
 
 ###### All
-![GeniusUI](https://raw.githubusercontent.com/qiujuer/Genius-Android/resource/images/second/20505B1D.png)
+![GeniusUI](https://raw.githubusercontent.com/qiujuer/Genius-Android/resource/images/second/172755E3.png)
 
 
 ## Function modules
