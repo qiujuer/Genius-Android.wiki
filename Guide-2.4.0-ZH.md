@@ -1,6 +1,6 @@
 ## Version 2.4.0 Guide
 
-[`中文`](Guide-2.4.0-ZH.md) [`English`](Guide-2.4.0.md) [`Guides`](GuideCatalog.md) [`Sample`](https://raw.githubusercontent.com/qiujuer/Genius-Android/resource/simples/genius_2.4.0.apk)
+[`中文`](Guide-2.4.0-ZH) [`English`](Guide-2.4.0) [`Guides`](GuideCatalog) [`Sample`](https://raw.githubusercontent.com/qiujuer/Genius-Android/resource/simples/genius_2.4.0.apk)
 
 
 ## Genius-Android是什么?
@@ -98,7 +98,7 @@ dependencies {
 
 * 版本：`2.4.0`
 * 日期：`2015-03-02`
-* 日志：[`更新日志`](NotesSecond.md)
+* 日志：[`更新日志`](NotesSecond)
 
 
 ## 使用方法
@@ -495,7 +495,7 @@ Tools.getSerialNumber();
 
 项目中含有一个库以及一个测试项目，可将库导入到自己的项目中使用。
 
-[`Eclipse`](EclipseImport.md) 中无法直接导入项目，请先建立一个项目按照对应目录拷贝到项目中。
+[`Eclipse`](EclipseImport) 中无法直接导入项目，请先建立一个项目按照对应目录拷贝到项目中。
 
 
 ## 反馈
