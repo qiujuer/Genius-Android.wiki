@@ -21,3 +21,17 @@
   > *  `Log` 可添加事件监听，方便界面显示日志信息
   > *  `FixedList` 定长队列，自动弹出，保持队列数量
   > *  `UIKit` 操作Ui线程，比如从子线程切换到主线程工作
+
+
+## 获取库
+
+* `Star` 和 `Fork` 项目。
+* `MavenCentral` 远程导入 :
+
+```gradle
+// 在项目 "build.gradle" 中添加
+dependencies {
+  compile 'com.github.qiujuer:genius:3.0.0'
+}
+
+```
