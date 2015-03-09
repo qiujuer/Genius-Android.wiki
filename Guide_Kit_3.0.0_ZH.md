@@ -14,7 +14,7 @@
 
 * `util`
   > *  `AppContext` 全局、存取方便快捷
-  > *  `HashUtils`  字符串与文件`MD5`获取
+  > *  `HashKit`  字符串与文件`MD5`获取
   > *  `Tools` `ID` `SN` 确定设备唯一标识
   > *  `Log` 如系统Log一样使用简单，一键开关
   > *  `Log` 可存储日志到文件，方便分析差错
