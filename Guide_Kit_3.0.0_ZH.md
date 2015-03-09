@@ -35,3 +35,18 @@ dependencies {
 }
 
 ```
+## 更新日志
+
+* 版本：`3.0.0`
+* 日期：`2015-03-07`
+* 日志：[`更新日志`](NotesThird)
+
+## 使用方法
+
+##### 初始化与销毁
+
+```java
+GeniusKit.initialize(Application application);
+GeniusKit.dispose();
+
+```
