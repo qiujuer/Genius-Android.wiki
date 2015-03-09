@@ -47,8 +47,8 @@ dependencies {
 ##### Initialization and destruction
 
 ```java
-Genius.initialize(Application application);
-Genius.dispose();
+GeniusKit.initialize(Application application);
+GeniusKit.dispose();
 
 ```
 
@@ -132,14 +132,14 @@ list.setMaxSize(3);
 List<Integer> list1 = new FixedList<Integer>(2);
 
 
-// ====================HashUtils==================
+// ====================HashKit==================
 // Hash to calculate(Md5)
 // String with the file can be calculated Md5 value
 
 // Get the MD5
-String hash = HashUtils.getMD5String(String str);
+String hash = HashKit.getMD5String(String str);
 // Access to the file MD5
-String hash = HashUtils.getMD5String(File file);
+String hash = HashKit.getMD5String(File file);
 
 
 // ======================Log======================
