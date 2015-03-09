@@ -32,7 +32,7 @@
 ```gradle
 // 在项目 "build.gradle" 中添加
 dependencies {
-  compile 'com.github.qiujuer:genius:3.0.0'
+  compile 'com.github.qiujuer:genius-kit:3.0.0-SNAPSHOT'
 }
 
 ```
