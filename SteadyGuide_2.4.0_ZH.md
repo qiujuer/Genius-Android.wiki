@@ -1,6 +1,6 @@
 ## Version 2.4.0 Guide
 
-[`中文`](SteadyGuide_2.4.0_ZH) [`English`](SteadyGuide_2.4.0) [`Guides`](GuideCatalog) [`Sample`](https://raw.githubusercontent.com/qiujuer/Genius-Android/resource/simples/steady/genius_2.4.0.apk)
+[`中文`](SteadyGuide_2.4.0_ZH) [`English`](SteadyGuide_2.4.0) [`Guides`](GuideCatalog) [`Sample`](https://raw.githubusercontent.com/qiujuer/Genius-Android/resource/release/simple-steady_2.4.0.apk)
 
 
 ## Genius-Android是什么?
