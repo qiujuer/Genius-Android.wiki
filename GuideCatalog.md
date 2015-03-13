@@ -17,5 +17,5 @@
 
 * `Kit`
   * `Version 1.0.0`
-    > *  [`English`](CapriceGuide_Kit_1.0.0)
-    > *  [`中文`](CapriceGuide_Kit_1.0.0_ZH)
+    > [`English`](CapriceGuide_Kit_1.0.0)
+    > [`中文`](CapriceGuide_Kit_1.0.0_ZH)
