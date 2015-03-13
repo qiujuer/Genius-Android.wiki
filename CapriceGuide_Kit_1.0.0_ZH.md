@@ -1,3 +1,7 @@
+## Version 1.0.0 Guide
+
+[`中文`](CapriceGuide_Kit_1.0.0_ZHH) [`English`](CapriceGuide_Kit_1.0.0) [`Guides`](GuideCatalog) 
+
 ## 功能模块
 
 * `command`
