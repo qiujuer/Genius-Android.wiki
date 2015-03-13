@@ -42,9 +42,9 @@ dependencies {
 ```
 ## Update Log 
 
-* Version: `3.0.0`
+* Version: `1.0.0`
 * Date: `2015-03-07`
-* Log: [`Notes`](NotesThird)
+* Log: [`Notes`](CapriceNotes_Kit_1.X)
 
 
 ## Method of application
