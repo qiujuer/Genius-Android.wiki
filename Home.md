@@ -1,18 +1,19 @@
 Welcome to the Genius-Android wiki!
 
-== Quick Links ==
+### == Quick Links ==
 
 * [Sites](http://genius.qiujuer.net/)
 * [Qiujuer](http://www.qiujuer.net/)
 
 
-== Wiki Links ==
+### == Wiki Links ==
 
 * [Guides](GuideCatalog)
 * [ImportEclipse](EclipseImport)
+* [Resource](Resource)
 
 
-== Notes Links ==
+### == Notes Links ==
 
 * STEADY
   >* [V1.X](SteadyNotes_1.X)
