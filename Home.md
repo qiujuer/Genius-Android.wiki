@@ -14,6 +14,9 @@ Welcome to the Genius-Android wiki!
 
 == Notes Links ==
 
-* [V-III...Start](NotesThird)
-* [V-II....Running](NotesSecond)
-* [V-I.....End](NotesFirst)
+* STEADY
+  >* [V-1.X](SteadyNotes_1.X)
+  >* [V-2.X](SteadyNotes_2.X)
+
+* CAPRICE
+  >* [V-1.X](CapriceNotes_1.X)
