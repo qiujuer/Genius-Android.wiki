@@ -95,7 +95,7 @@
 
 * Version: `1.0.0`
 * Date: `2014-12-26 00:20`
-* Log: [`Notes`](NotesFirst)
+* Log: [`Notes`](SteadyNotes_1.X)
 
 
 ## Method of application
