@@ -2,7 +2,7 @@ This Is Genius-Android Resource
 
 ## Sample
 
-* [Steady_2.4.0](https://raw.githubusercontent.com/qiujuer/Genius-Android/resource/simples/steady/genius_2.4.0.apk)
+* [Steady_2.4.0](https://raw.githubusercontent.com/qiujuer/Genius-Android/resource/release/simple-steady_2.4.0.apk)
 
 
 ## Release
