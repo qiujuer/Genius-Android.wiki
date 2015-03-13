@@ -44,7 +44,7 @@ dependencies {
 
 * 版本：`1.0.0`
 * 日期：`2015-03-07`
-* 日志：[`更新日志`](NotesThird)
+* 日志：[`更新日志`](CapriceNotes_Kit_1.X)
 
 ## 使用方法
 
