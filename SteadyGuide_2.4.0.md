@@ -98,7 +98,7 @@ dependencies {
 
 * Version: `2.4.0`
 * Date: `2015-03-02`
-* Log: [`Notes`](NotesSecond)
+* Log: [`Notes`](SteadyNotes_2.X)
 
 
 ## Method of application
