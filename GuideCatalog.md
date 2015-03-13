@@ -14,7 +14,11 @@
 
 * `UI`
 
-  None.
+  * `Version 1.0.0`
+
+    > [`English`](CapriceGuide_UI_1.0.0)
+    > [`中文`](CapriceGuide_UI_1.0.0_ZH)
+
 
 * `Kit`
   * `Version 1.0.0`
