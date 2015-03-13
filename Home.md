@@ -19,4 +19,4 @@ Welcome to the Genius-Android wiki!
   >* [V2.X](SteadyNotes_2.X)
 
 * CAPRICE
-  >* [V1.X](CapriceNotes_1.X)
+  >* [Kit-V1.X](CapriceNotes_Kit_1.X)
