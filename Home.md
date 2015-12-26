@@ -14,19 +14,19 @@ Welcome to the Genius-Android wiki!
 * [CAPRICE](CapriceNotes)
 
 
-## Menu
+### Guides
 
-### `STEADY` 
+#### `STEADY` 
 
 * `Version 2.4.0`
-  > *  [`English`](SteadyGuide_2.4.0)
-  > *  [`中文`](SteadyGuide_2.4.0_ZH)
+  > *  [`English`](SteadyGuide-2.4.0)
+  > *  [`中文`](SteadyGuide-2.4.0-ZH)
 
 * `Version 1.0.0`
-  > *  [`English`](SteadyGuide_1.0.0)
-  > *  [`中文`](SteadyGuide_1.0.0_ZH)
+  > *  [`English`](SteadyGuide-1.0.0)
+  > *  [`中文`](SteadyGuide-1.0.0-ZH)
 
-### `CAPRICE` 
+#### `CAPRICE` 
 
 * [`UI`](http://genius.qiujuer.net/)
 * [`Res`](http://genius.qiujuer.net/)
