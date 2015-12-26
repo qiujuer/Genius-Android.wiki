@@ -83,7 +83,7 @@
 ## Get library
 
 * `Star` and `Fork` this project.
-* `MavenCentral` remote import:
+*  Gradle:
 
 ```gradle
 // Adding to your project "build.gradle" file
@@ -93,12 +93,22 @@ dependencies {
 
 ```
 
+*  Maven:
+```gradle
+<dependency>
+    <groupId>com.github.qiujuer</groupId>
+    <artifactId>genius</artifactId>
+    <version>2.4.0</version>
+</dependency>
+
+```
+
 
 ## Update Log 
 
 * Version: `2.4.0`
 * Date: `2015-03-02`
-* Log: [`Notes`](SteadyNotes_2.X)
+* Log: [`Notes`](SteadyNotes)
 
 
 ## Method of application
