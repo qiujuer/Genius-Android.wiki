@@ -281,7 +281,7 @@ BlurKit.blurNativelyPixels(Bitmap bitmap, int radius, boolean canReuseInBitmap);
 ```
 
 
-##### `animation` 模块
+##### `animation` module
 
 ```java
 // TouchEffectAnimator Allowed to add click on special effects to your control
