@@ -16,5 +16,4 @@ Welcome to the Genius-Android wiki!
 #### == Notes Links ==
 
 * [STEADY](SteadyNotes)
-
 * [CAPRICE](CapriceNotes)
