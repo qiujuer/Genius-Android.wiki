@@ -18,5 +18,5 @@ Welcome to the Genius-Android wiki!
 * [STEADY](SteadyNotes)
 
 * CAPRICE
-  >* [UI](CapriceNotes_UI_1.X)
-  >* [Kit](CapriceNotes_Kit_1.X)
+  >* [UI](CapriceNotes-UI)
+  >* [Kit](CapriceNotes-Kit)
