@@ -1,6 +1,6 @@
 ## Version 1.0.0 Guide
 
-[`中文`](SteadyGuide_1.0.0_ZH) [`English`](SteadyGuide_1.0.0) [`Guides`](GuideCatalog) 
+[`中文`](SteadyGuide-1.0.0-ZH) [`English`](SteadyGuide-1.0.0) 
 
 
 ## Genius-Android是什么?
@@ -62,7 +62,7 @@
   *  `*.jar` 无法使用控件资源，如字体和 `R..`。
   *  `*.aar` 能使用所有的类和控件以及字体等。
   *  `*.aar` 本地引入方法：
-* `Eclipse` [`Eclipse导入详解`](EclipseImport)
+* `Eclipse` [`Eclipse导入详解`](https://github.com/qiujuer/BeFoot/tree/master/blog/import-aar-eclipse)
 * `Android Studio` :
   *  `*.aar` 本地导入方法：
   
@@ -95,7 +95,7 @@
 
 * 版本：`1.0.0`
 * 日期：`2014-12-26 00:20`
-* 日志：[`更新日志`](SteadyNotes_1.X)
+* 日志：[`更新日志`](SteadyNotes)
 
 
 ## 使用方法
