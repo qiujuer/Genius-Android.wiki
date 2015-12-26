@@ -83,7 +83,7 @@
 ## 获取库
 
 * `Star` 和 `Fork` 项目。
-* `MavenCentral` 远程导入 :
+* `Gradle` :
 
 ```gradle
 // 在项目 "build.gradle" 中添加
@@ -93,12 +93,22 @@ dependencies {
 
 ```
 
+* `Maven` :
+```gradle
+<dependency>
+    <groupId>com.github.qiujuer</groupId>
+    <artifactId>genius</artifactId>
+    <version>2.4.0</version>
+</dependency>
+
+```
+
 
 ## 更新日志
 
 * 版本：`2.4.0`
 * 日期：`2015-03-02`
-* 日志：[`更新日志`](SteadyNotes_2.X)
+* 日志：[`更新日志`](SteadyNotes)
 
 
 ## 使用方法
