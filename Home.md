@@ -9,7 +9,7 @@ Welcome to the Genius-Android wiki!
 #### == Wiki Links ==
 
 * [Guides](GuideCatalog)
-* [ImportEclipse](EclipseImport)
+* [ImportToEclipse](https://github.com/qiujuer/BeFoot/tree/master/blog/import-aar-eclipse)
 * [Resource](Resource)
 
 
