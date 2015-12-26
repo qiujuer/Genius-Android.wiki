@@ -62,7 +62,7 @@
   *  `*.jar` unable to use a control resources, Such as font and `R..`
   *  `*.aar` can use all of the classes and controls as well as the font, etc
   *  `*.aar` locally introduction methods:
-* `Eclipse` [Eclipse Import](EclipseImport)
+* `Eclipse` [Eclipse Import](https://github.com/qiujuer/BeFoot/tree/master/blog/import-aar-eclipse)
 * `Android Studio` :
   *  `*.aar` The local import:
   
